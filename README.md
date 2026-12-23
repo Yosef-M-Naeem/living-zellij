@@ -1,6 +1,6 @@
 # living-zellij
 
-Living Zellij (الزليج الحي), a mobile mini-golf prototype with 101 levels.
+Living Zellij (الزليج الحي), a mobile mini-golf prototype with 176 levels.
 
 Play: https://yosef-m-naeem.github.io/living-zellij/
 
